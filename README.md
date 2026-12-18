@@ -3,24 +3,21 @@
   <img width="100%" src="./console.svg" alt="Zhivar84 — Python, C++ and a spinning ASCII knot.">
 </picture>
 
-### `~ $ neofetch`
+<h2 align="center">Zhivar Mohammadzadeh</h2>
 
-```text
-USER       Zhivar Mohammadzadeh (@Zhivar84)
-FIELD      Mechanical Engineering
-OS         Windows
-INTERESTS  Python · C++ · Software development
-CAD        SOLIDWORKS
-```
-
-<p align="center" dir="rtl" lang="fa">
-  از آهنِ خاموش، آواز می‌سازم<br>
-  با چند خط فرمان، پرواز می‌سازم
+<p align="center">
+  <strong>Mechanical Engineer</strong> &nbsp;·&nbsp; Python &amp; C++ &nbsp;·&nbsp; Windows
 </p>
 
-### `~ $ ./socials`
+I write **Python** scripts to automate repetitive engineering tasks. I also design parts in **SOLIDWORKS** and use **DEFORM** to see how metal flows as a part takes shape.
 
-[Telegram · @zhivar8](https://t.me/zhivar8)  ·  [zhivarmohammadzadeh@gmail.com](mailto:zhivarmohammadzadeh@gmail.com)
+<p align="center">
+  <a href="https://zhivarmohammadzadeh.ir/"><strong>zhivarmohammadzadeh.ir ↗</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://t.me/zhivar8">Telegram</a>
+  &nbsp; · &nbsp;
+  <a href="mailto:zhivarmohammadzadeh@gmail.com">Email</a>
+</p>
 
 <picture>
   <source media="(max-width: 575px)" srcset="./stats-small.svg">
